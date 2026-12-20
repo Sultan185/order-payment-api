@@ -368,3 +368,7 @@ $manager->register(new MpesaGateway(
 ```
 
 The gateway is immediately available. The validation in `ProcessPaymentRequest` picks up the new method automatically via `PaymentGatewayManager::getSupportedMethods()` — no further changes needed.
+
+---
+
+Built by [Mohamed Ashraf Sultan](https://sultan185.github.io/pro)
